@@ -5,7 +5,7 @@ const val = await Flex.get(Promise.reject('ops'), {onError: () => 123});
 // val = 123
 ```
 
-To receive more error detail inside `onError`, use value-name option:
+To receive more error details inside `onError`, use value-name option:
 
 ```ts
 const onError = (err: any, name: string) => {
