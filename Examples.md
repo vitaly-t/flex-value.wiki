@@ -10,8 +10,8 @@ To receive more error details inside `onError`, use value-name option:
 ```ts
 const onError = (err: any, name: string) => {
     // err = 'ops'
-    // name = 'val'
+    // name = 'value'
 };
 
-const val = await Flex.get(Promise.reject('ops'), {onError, name: 'val'});
+const value = await Flex.get(Promise.reject('ops'), {onError, name: 'value'});
 ```
