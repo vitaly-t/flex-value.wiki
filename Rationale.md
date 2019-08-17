@@ -28,4 +28,13 @@ try {
 // use the value here
 ```
 
-However, this is simplified, because you also need to handle
+Now what if the value also needs to support a callback function to return the value? Or even more interesting, let it support a function that returns a promise. Then your declaration becomes:
+
+```ts
+interface IData {
+   value: string | Promise<string> | (() => string | Promise<string>);
+}
+```
+
+Now handling such flexible type becomes quite complex. Not only you need to verify the type and execute the correct action, but for each case you need to handle errors differently. This will result in a fairly large block of code, to handle all situations, and can be quite error prone.
+
