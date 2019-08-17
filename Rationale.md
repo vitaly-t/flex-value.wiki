@@ -52,7 +52,7 @@ And then the value can be retrieved like this:
 const value = await Flex.get(data.value);
 ```
 
-And you can handle all types of errors in a generic way:
+And you can use a unified error handler, to handle errors of all types:
 
 ```ts
 const onError = e => {
