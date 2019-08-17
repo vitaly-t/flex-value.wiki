@@ -38,7 +38,7 @@ Handling such flexible type becomes quite complex: not only you need to verify t
 
 And this is what this library solves. It lets you declare and use flexible, fully dynamic types, as shown above, while handling them as well as any errors in a very simple, generic way.
 
-The last declaration can be changed to this one:
+Using this library, we change the last declaration to the following:
 
 ```ts
 interface IData {
