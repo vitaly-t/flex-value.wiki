@@ -6,7 +6,7 @@ interface IData {
 }
 ```
 
-And you want to extend it, and make `value` asynchronous, so you change the declaration to this:
+And you want to allow asynchronous resolution for `value`, so you change the declaration to this:
 
 ```ts
 interface IData {
