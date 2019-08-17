@@ -24,8 +24,6 @@ try {
     // - handle the error;
     // - maybe even set value to something else.
 }
-
-// use the value here
 ```
 
 Now what if the value also needs to support a callback function to return the value? Or even more interesting, let it support a function that returns a promise. Then your declaration becomes:
