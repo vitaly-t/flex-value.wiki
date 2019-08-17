@@ -42,7 +42,7 @@ Using this library, we change the last declaration to the following:
 
 ```ts
 interface IData {
-  value: FlexValue<string>; // string | Promise<string> | (()=> string | Promise<string>);
+  value: FlexValue<string>; // string | Promise<string> | (()=> string | Promise<string>)
 }
 ```
 
