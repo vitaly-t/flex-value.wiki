@@ -62,12 +62,12 @@ const onError = e => {
 const value = await Flex.get(data.value, {onError});
 ```
 
-And you can even provide a same-type value from `onError`, to be used when in error:
+You can even provide a same-type value from `onError`, to be used when in error:
 
 ```ts
 const value = await Flex.get(data.value, {onError: () => 'err-value'});
 ```
 
-You can handle synchronous values in the same, see [Sync Values].
+See also [Sync Values] - for handling strictly synchronous values.
 
 [Sync Values]:https://github.com/vitaly-t/flex-value/wiki/Sync-Values
