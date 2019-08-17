@@ -11,7 +11,7 @@ interface IData {
 And then for a `data: IData` object, you can get the value like this:
 
 ```ts
-const value = Flex.getSync(data.value);
+const value: string = Flex.getSync(data.value);
 ```
 
 The difference from `FlexValue` is that you do not use `await`, and when `getSync` detects a promise or a function that returns one, it throws an error (or calls `onError` when specified):
@@ -21,5 +21,5 @@ const onError = e => {
     // e = Error('Value cannot be asynchronous.')
 }
 
-const value = Flex.getSync(Promise.resolve('hello'), {onError});
+const value: string = Flex.getSync(Promise.resolve('hello'), {onError});
 ```
