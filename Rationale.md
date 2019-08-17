@@ -72,4 +72,4 @@ const value = await Flex.get(data.value, {onError: () => 'err-value'});
 
 And you can handle synchronous values in the same, see [Sync Values].
 
-[Sync Values]::https://github.com/vitaly-t/flex-value/wiki/Sync-Values
+[Sync Values]:https://github.com/vitaly-t/flex-value/wiki/Sync-Values
