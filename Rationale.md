@@ -48,7 +48,7 @@ interface IData {
 }
 ```
 
-And the value can be retrieved like this:
+And the value for all types can be retrieved like this:
 
 ```ts
 const value = await Flex.get(data.value);
