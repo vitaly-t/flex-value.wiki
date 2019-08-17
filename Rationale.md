@@ -39,3 +39,30 @@ interface IData {
 Handling such flexible type becomes quite complex. Not only you need to verify the type and execute the correct action, but for each case you need to handle errors differently. This will result in a fairly large block of code, to handle all situations, and can be quite error prone.
 
 This is what this library solves. It lets you declare and use flexible, fully dynamic types, while handling them along with errors in a very simple, generic way.
+
+The last declaration can be changed to this one:
+
+```ts
+interface IData {
+   value: FlexValue<string>;
+}
+```
+
+And the value can be retrieved like this:
+
+```ts
+const value = await Flex.get(data.value);
+```
+
+And you can handle all types of errors in a generic way:
+
+```ts
+const onError = e => {
+    // - handle the error here;
+
+    // - can optionally return a same-type value:
+    return 'err-value'; // strongly-typed
+};
+
+const value = await Flex.get(data.value, {onError});
+```
