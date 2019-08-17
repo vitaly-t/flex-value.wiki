@@ -22,7 +22,7 @@ try {
     value = await data.value;
 } catch(e) {
     // - handle the error;
-    // - maybe set value to something else.
+    // - maybe even set value to something else.
 }
 
 // use the value here
