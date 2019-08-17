@@ -65,7 +65,7 @@ const value = await Flex.get(data.value, {onError});
 You can even provide a same-type value from `onError`, to be used when in error:
 
 ```ts
-const value = await Flex.get(data.value, {onError: () => 'err-value'});
+const value = await Flex.get<string>(data.value, {onError: () => 'err-value'});
 ```
 
 See also [Sync Values] - for handling strictly synchronous values.
