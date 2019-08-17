@@ -4,7 +4,7 @@ When the value type must be either direct or a function to return value, you can
 import {Flex, FlexValueSync} from 'flex-value';
 
 interface IData {
-    value: FlexValueSync<string>;
+    value: FlexValueSync<string>; // the same as: string | () => string
 }
 ```
 
