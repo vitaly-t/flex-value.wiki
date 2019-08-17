@@ -58,7 +58,7 @@ And you can handle all types of errors in a generic way:
 
 ```ts
 const onError = e => {
-    // - handle the error here;
+    // handle the error here
 };
 
 const value = await Flex.get(data.value, {onError});
