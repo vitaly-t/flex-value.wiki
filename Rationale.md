@@ -14,7 +14,7 @@ interface IData {
 }
 ```
 
-So if you have a `data: IData` object, you can get the value like this:
+So if you have a `data: IData` object, you can get the actual value like this:
 
 ```ts
 let value: string;
