@@ -28,9 +28,9 @@ The same, using `name`:
 
 ```ts
 const onError = (e: any, name?: string) => {
-    // e = Error('Value "someValue" cannot be asynchronous.')
-    // name = 'someValue'
+    // e = Error('Value "myVal" cannot be asynchronous.')
+    // name = 'myVal'
 }
 
-const someValue: string = Flex.getSync(Promise.resolve('hello'), {onError, name: 'someValue'});
+const myVal: string = Flex.getSync(Promise.resolve('hello'), {onError, name: 'myVal'});
 ```
