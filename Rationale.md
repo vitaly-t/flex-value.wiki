@@ -56,7 +56,7 @@ And you can use a unified error handler, to handle errors of all types:
 
 ```ts
 const onError = e => {
-    // handle the error here
+    // any error thrown or promise reject ends up here
 };
 
 const value = await Flex.get(data.value, {onError});
