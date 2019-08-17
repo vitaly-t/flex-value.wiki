@@ -36,5 +36,6 @@ interface IData {
 }
 ```
 
-Now handling such flexible type becomes quite complex. Not only you need to verify the type and execute the correct action, but for each case you need to handle errors differently. This will result in a fairly large block of code, to handle all situations, and can be quite error prone.
+Handling such flexible type becomes quite complex. Not only you need to verify the type and execute the correct action, but for each case you need to handle errors differently. This will result in a fairly large block of code, to handle all situations, and can be quite error prone.
 
+This is what this library solves. It lets you declare and use flexible, fully dynamic types, while handling them along with errors in a very simple, generic way.
