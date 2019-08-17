@@ -1,4 +1,4 @@
-Let's say you have a simple interface:
+Suppose you have a simple interface:
 
 ```ts
 interface IData {
