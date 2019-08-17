@@ -34,3 +34,6 @@ const onError = (e: any, name?: string) => {
 
 const myVal: string = Flex.getSync(Promise.resolve('test'), {onError, name: 'myVal'});
 ```
+
+In all, method `Flex.getSync` is there to handle values that cannot be asynchronous, i.e. must be either a simple (non-promise) value, or a function that returns a simple (non-promise) value. And when encountering anything asynchronous, the method reports it as an error.
+
