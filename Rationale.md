@@ -46,7 +46,7 @@ interface IData {
 }
 ```
 
-And then the value can be retrieved like this:
+And then the actual value can be resolved like this:
 
 ```ts
 const value = await Flex.get(data.value);
