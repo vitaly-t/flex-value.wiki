@@ -59,10 +59,13 @@ And you can handle all types of errors in a generic way:
 ```ts
 const onError = e => {
     // - handle the error here;
-
-    // - can optionally return a same-type value:
-    return 'err-value'; // strongly-typed
 };
 
 const value = await Flex.get(data.value, {onError});
+```
+
+And you can even provide a same-type value from `onError`, to be used when in error:
+
+```ts
+const value = await Flex.get(data.value, {onError: () => 'err-value'});
 ```
