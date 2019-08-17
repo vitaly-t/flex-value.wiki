@@ -24,7 +24,7 @@ const onError = e => {
 const value: string = Flex.getSync(Promise.resolve('test'), {onError});
 ```
 
-The same, using `name`:
+The same, but with `name`:
 
 ```ts
 const onError = (e: any, name?: string) => {
