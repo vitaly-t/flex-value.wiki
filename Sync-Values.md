@@ -23,3 +23,14 @@ const onError = e => {
 
 const value: string = Flex.getSync(Promise.resolve('hello'), {onError});
 ```
+
+The same, using `name`:
+
+```ts
+const onError = (e: any, name?: string) => {
+    // e = Error('Value "someValue" cannot be asynchronous.')
+    // name = 'someValue'
+}
+
+const someValue: string = Flex.getSync(Promise.resolve('hello'), {onError, name: 'someValue'});
+```
