@@ -1,7 +1,7 @@
 Available resources:
 
 * [Rationale] - why use this library
-* [Examples] - extended examples of using the library
+* [Examples] - more examples of using the library
 * [Sync Values] - using synchronous values
 
 [Sync Values]:https://github.com/vitaly-t/flex-value/wiki/Sync-Values
