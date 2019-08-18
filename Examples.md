@@ -15,3 +15,15 @@ const onError = (err: any, name?: string) => {
 
 const value = await Flex.get(Promise.reject('ops'), {onError, name: 'value'});
 ```
+
+When the value is presented by a function, we can specify its calling context via option `cc`:
+
+```ts
+const cc = {}; // calling context;
+
+function getValue() {
+    // this = cc
+}
+
+const value = await Flex.get(getValue, {cc});
+```
