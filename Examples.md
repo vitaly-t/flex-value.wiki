@@ -26,7 +26,7 @@ function getValue() {
 }
 
 const value = await Flex.get(getValue, {cc});
-// which is equivalent to this:
+// which is equivalent to direct function usage like this:
 const value = await Flex.get(getValue.bind(cc));
-// except it is optional function type versus forced one
+// i.e. it is optional function type versus forced one
 ```
