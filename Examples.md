@@ -26,4 +26,6 @@ function getValue() {
 }
 
 const value = await Flex.get(getValue, {cc});
+// above is the same as this:
+const value = await Flex.get(getValue.bind(cc));
 ```
