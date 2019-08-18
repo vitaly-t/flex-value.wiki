@@ -26,6 +26,7 @@ function getValue() {
 }
 
 const value = await Flex.get(getValue, {cc});
-// above is the same as this:
+// which is equivalent to this:
 const value = await Flex.get(getValue.bind(cc));
+// except via option we allow optional function type, while direct bind means forced type
 ```
