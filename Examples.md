@@ -39,7 +39,7 @@ A practical example of resolving values for an interface that's filled by the cl
 interface IDriver {
     config: FlexValue<IConfig>;
     user: FlexValue<string>;
-    password?: FlexValue<string|undefined>;    
+    password?: FlexValue<string|void>;    
 }
 ```
 
