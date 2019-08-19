@@ -30,3 +30,26 @@ const value = await Flex.get(getValue, {cc});
 const value = await Flex.get(getValue.bind(cc));
 // i.e. it is optional function type versus forced one
 ```
+
+### complete example
+
+Say you expose an interface for the client to set fully-dynamic values in it:
+
+```ts
+interface IDriver {
+    config: FlexValue<IConfig>;
+    user: FlexValue<string>;
+    password: FlexValue<string | null>;    
+}
+
+And when you want to get all the latest values, from `driver: IDriver`:
+
+```ts
+const onError = (err: any, name?: string) => {
+    console.log(`Failed to resolve "${name}":`, err);
+};
+
+const config = await Flex.get(driver.config, {onError, name: 'config'});
+const user = await Flex.get(driver.user, {onError, name: 'user'});
+const password = await Flex.get(driver.password, {onError, name: 'password'});
+```
