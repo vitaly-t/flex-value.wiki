@@ -33,13 +33,13 @@ const value = await Flex.get(getValue.bind(cc));
 
 ### complete example
 
-A practical example of resolving values for an interface filled by the client.
+A practical example of resolving values for an interface filled by the client, strongly-typed in `strict` mode.
 
 ```ts
 interface IDriver {
     config: FlexValue<IConfig>;
     user: FlexValue<string>;
-    password?: FlexValue<string>;    
+    password?: FlexValue<string|undefined>;    
 }
 ```
 
