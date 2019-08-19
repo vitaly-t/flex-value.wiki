@@ -41,6 +41,7 @@ interface IDriver {
     user: FlexValue<string>;
     password: FlexValue<string | null>;    
 }
+```
 
 And when you want to get all the latest values, from `driver: IDriver`:
 
