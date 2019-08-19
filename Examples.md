@@ -33,7 +33,7 @@ const value = await Flex.get(getValue.bind(cc));
 
 ### complete example
 
-A practical example of resolving values for an interface that's filled by the client, while strongly-typed in `strict` mode.
+A practical example of resolving values for an interface that's filled by the client, while strongly-typed, and in `strict` mode.
 
 ```ts
 interface IDriver {
