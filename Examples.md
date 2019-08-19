@@ -37,9 +37,9 @@ A practical example of resolving values for an interface that's filled by the cl
 
 ```ts
 interface IDriver {
-    config: FlexValue<IConfig>;
-    user: FlexValue<string>;
-    password?: FlexValue<string|void>;    
+    config: FlexValue<IConfig>; // complex type
+    user: FlexValue<string>; // simple type
+    password?: FlexValue<string|void>; // simple optional type
 }
 ```
 
