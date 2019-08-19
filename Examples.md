@@ -33,7 +33,7 @@ const value = await Flex.get(getValue.bind(cc));
 
 ### complete example
 
-Say you expose an interface for the client to set fully-dynamic values in it:
+A practical example of resolving values for an interface filled by the client.
 
 ```ts
 interface IDriver {
