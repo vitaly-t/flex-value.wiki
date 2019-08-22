@@ -54,3 +54,5 @@ const config = await Flex.get(driver.config, {onError, name: 'config'});
 const user = await Flex.get(driver.user, {onError, name: 'user'});
 const password = await Flex.get(driver.password, {onError, name: 'password'});
 ```
+
+This approach saves on a lot of extra lines of code you would otherwise need, in order to handle all the value-type cases and the error-handling logic for each type.
