@@ -6,7 +6,7 @@ export interface IData {
 }
 ```
 
-And you want to add asynchronous support for some clients, so you extend the type like this:
+And you want to add asynchronous support for some clients, so you extend the type to this:
 
 ```ts
 export interface IData {
