@@ -26,10 +26,10 @@ try {
 }
 ```
 
-Now what if the value also needs to support a callback function to return the value? Or even more interesting, let it support a function that returns a promise. Then your declaration becomes:
+Now what if some clients want to use a callback function to return the value, or even a callback that returns a promise? Then your declaration becomes:
 
 ```ts
-interface IData {
+export interface IData {
    value: string | Promise<string> | (() => string | Promise<string>);
 }
 ```
