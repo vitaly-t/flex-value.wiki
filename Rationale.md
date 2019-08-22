@@ -1,20 +1,20 @@
-Suppose you have a simple interface:
+Suppose your module exposes a simple interface:
 
 ```ts
-interface IData {
+export interface IData {
    value: string;
 }
 ```
 
-And you want to allow asynchronous resolution for `value`, so you change the declaration to this:
+And you want to add asynchronous support for some clients, so you extend the type like this:
 
 ```ts
-interface IData {
+export interface IData {
    value: string | Promise<string>;
 }
 ```
 
-So if you have a `data: IData` object, you can get the actual value like this:
+So if you have a `data: IData` object, you can retrieve the actual value like this:
 
 ```ts
 let value: string;
