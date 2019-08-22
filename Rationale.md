@@ -14,7 +14,7 @@ export interface IData {
 }
 ```
 
-So if you have a `data: IData` object, you can retrieve the actual value like this:
+So when the client provides a `data: IData` object, you can retrieve the actual value like this:
 
 ```ts
 let value: string;
