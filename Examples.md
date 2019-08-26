@@ -55,4 +55,4 @@ const user = await Flex.get(driver.user, {onError, name: 'user'});
 const password = await Flex.get(driver.password, {onError, name: 'password'});
 ```
 
-This approach saves on a lot of extra lines of code you would otherwise need, in order to handle all the value-type cases and the error-handling logic for each type. And we keeps all errors traceable, with the help of `name` property for each value resolution.
+This approach saves on a lot of extra lines of code you would otherwise need, in order to handle all the value-type cases and the error-handling logic for each type. And we keep all errors traceable, with the help of `name` property for each value resolution.
